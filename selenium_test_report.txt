@@ -1,0 +1,9 @@
+SELENIUM LOGIN TEST REPORT
+======================================================================
+
+Date: 2025-11-03 00:52:13
+URL: https://practicetestautomation.com/practice-test-login/
+
+Total Tests: 5
+Passed: 5
+Success Rate: 100.0%
